@@ -1,0 +1,589 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>六家企业发展模式与转型路径深度研究报告</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #FFFFFF;
+        }
+        .card {
+            background-color: white;
+            border: 1px solid #E5E7EB;
+            border-radius: 1.25rem; /* 20px */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            overflow: hidden;
+            position: relative;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+        }
+        .highlight-gradient-blue {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0), rgba(59, 130, 246, 0.05));
+        }
+        .highlight-gradient-green {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0), rgba(16, 185, 129, 0.05));
+        }
+        .highlight-gradient-purple {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0), rgba(139, 92, 246, 0.05));
+        }
+        .highlight-gradient-orange {
+            background: linear-gradient(135deg, rgba(249, 115, 22, 0), rgba(249, 115, 22, 0.05));
+        }
+        .highlight-gradient-red {
+            background: linear-gradient(135deg, rgba(239, 68, 68, 0), rgba(239, 68, 68, 0.05));
+        }
+        .highlight-gradient-cyan {
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0), rgba(6, 182, 212, 0.05));
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <div class="max-w-7xl mx-auto p-4 md:p-8">
+        <!-- 报告标题 -->
+        <div class="card mb-6 p-8 md:p-12 text-center">
+            <div class="absolute top-0 left-0 w-full h-full highlight-gradient-blue"></div>
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-4">六家企业发展模式与转型路径</h1>
+            <h2 class="text-2xl md:text-3xl font-semibold text-gray-600 mb-6">深度研究报告</h2>
+            <p class="text-lg text-gray-500 max-w-4xl mx-auto">基于石家庄中嘉采暖、石家庄多康采暖、上海国惠环境、上海中世建设咨询、石家庄中世建设工程、河北金盛达医疗六家企业的深入调研与对比分析</p>
+        </div>
+
+        <!-- 企业概览 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 mb-6">
+            <div class="card p-6 flex flex-col justify-between">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-blue"></div>
+                <div>
+                    <i class="fa-solid fa-industry text-3xl text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">采暖设备行业</h3>
+                    <p class="text-gray-600">石家庄中嘉采暖设备有限公司<br>石家庄多康采暖设备有限公司</p>
+                </div>
+                <div class="mt-4 text-right">
+                    <span class="text-3xl font-bold text-blue-600">2</span>
+                    <span class="text-gray-500 ml-1">家企业</span>
+                </div>
+            </div>
+            <div class="card p-6 flex flex-col justify-between">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-green"></div>
+                <div>
+                    <i class="fa-solid fa-leaf text-3xl text-green-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">环境科技</h3>
+                    <p class="text-gray-600">上海国惠环境科技股份有限公司</p>
+                </div>
+                <div class="mt-4 text-right">
+                    <span class="text-3xl font-bold text-green-600">1</span>
+                    <span class="text-gray-500 ml-1">家企业</span>
+                </div>
+            </div>
+            <div class="card p-6 flex flex-col justify-between">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-purple"></div>
+                <div>
+                    <i class="fa-solid fa-building-columns text-3xl text-purple-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">建筑工程咨询</h3>
+                    <p class="text-gray-600">上海中世建设咨询有限公司<br>石家庄中世建设工程有限公司</p>
+                </div>
+                <div class="mt-4 text-right">
+                    <span class="text-3xl font-bold text-purple-600">2</span>
+                    <span class="text-gray-500 ml-1">家企业</span>
+                </div>
+            </div>
+            <div class="card p-6 flex flex-col justify-between">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-red"></div>
+                <div>
+                    <i class="fa-solid fa-heart-pulse text-3xl text-red-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">医疗器械</h3>
+                    <p class="text-gray-600">河北金盛达医疗用品有限公司</p>
+                </div>
+                <div class="mt-4 text-right">
+                    <span class="text-3xl font-bold text-red-600">1</span>
+                    <span class="text-gray-500 ml-1">家企业</span>
+                </div>
+            </div>
+            <div class="card p-6 flex flex-col justify-between">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-orange"></div>
+                <div>
+                    <i class="fa-solid fa-map-marker-alt text-3xl text-orange-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">地域分布</h3>
+                    <p class="text-gray-600">石家庄 (4家) / 上海 (2家)</p>
+                </div>
+                <div class="mt-4 text-right">
+                    <span class="text-3xl font-bold text-orange-600">2</span>
+                    <span class="text-gray-500 ml-1">个城市</span>
+                </div>
+            </div>
+            <div class="card p-6 flex flex-col justify-between">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-cyan"></div>
+                <div>
+                    <i class="fa-solid fa-calendar-alt text-3xl text-cyan-500 mb-4"></i>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">成立时间跨度</h3>
+                    <p class="text-gray-600">1995年 - 2017年</p>
+                </div>
+                <div class="mt-4 text-right">
+                    <span class="text-3xl font-bold text-cyan-600">22</span>
+                    <span class="text-gray-500 ml-1">年</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 企业发展历程 -->
+        <div class="card mb-6 p-8">
+            <div class="absolute top-0 left-0 w-full h-full highlight-gradient-blue"></div>
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+                <i class="fa-solid fa-timeline text-blue-500 mr-3"></i>
+                企业发展历程与阶段性特征分析
+            </h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-700 mb-4">采暖设备行业双雄：差异化发展</h3>
+                    <div class="space-y-4">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-blue-800">中嘉采暖 (2015年成立)</h4>
+                            <p class="text-blue-700 mt-1">快速起步模式：借助"煤改清洁能源"政策东风，与多康技术合作获得7项国家发明专利，2015年推广量达10.5万台。</p>
+                        </div>
+                        <div class="bg-indigo-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-indigo-800">多康采暖 (2011年成立)</h4>
+                            <p class="text-indigo-700 mt-1">技术积累路径：2004年开始研发，2014-2016年快速扩张，年销量从1.6万台增至12万台，销售收入增长650%。</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-700 mb-4">其他行业代表企业</h3>
+                    <div class="space-y-4">
+                        <div class="bg-green-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-green-800">国惠环境 (2012年成立)</h4>
+                            <p class="text-green-700 mt-1">全产业链布局：从污泥处理到"固废资源化+3D建材+污水净化+生态修复"四大业务板块。</p>
+                        </div>
+                        <div class="bg-purple-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-purple-800">中世建设咨询 (2002年成立)</h4>
+                            <p class="text-purple-700 mt-1">稳健成长：2006年首次进入全国百强(第99位)，2011年跃升至第11位，拥有63项软件著作权。</p>
+                        </div>
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-red-800">金盛达医疗 (1995年成立)</h4>
+                            <p class="text-red-700 mt-1">价值链延伸：从贸易企业向研发制造转型，2021年获得医疗器械生产许可证。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 行业竞争地位 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-6 mb-6">
+            <div class="card p-8">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-green"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-trophy text-green-500 mr-3"></i>
+                    行业竞争地位与核心竞争力
+                </h2>
+                <div class="space-y-4">
+                    <div class="flex items-start">
+                        <i class="fa-solid fa-fire text-2xl text-red-500 mt-1 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">采暖设备行业</h3>
+                            <p class="text-gray-600">多康公司炉具热效率达80.1%，远超行业平均55%-60%；烟尘排放仅为国家标准的1/8。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fa-solid fa-recycle text-2xl text-green-500 mt-1 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">环境科技领域</h3>
+                            <p class="text-gray-600">国惠环境投建7座污泥焚烧发电厂，日处理能力超5000吨，"0元进场"商业模式创新。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fa-solid fa-calculator text-2xl text-purple-500 mt-1 mr-4"></i>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">工程咨询行业</h3>
+                            <p class="text-gray-600">中世建设咨询全国百强第11位，上海同行业唯一高新技术企业，拥有63项软件著作权。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card p-8">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-purple"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-chart-line text-purple-500 mr-3"></i>
+                    中世建设咨询行业排名变化
+                </h2>
+                <div class="h-80">
+                    <canvas id="rankChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- 地域发展模式差异 -->
+        <div class="card mb-6 p-8">
+            <div class="absolute top-0 left-0 w-full h-full highlight-gradient-orange"></div>
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+                <i class="fa-solid fa-map text-orange-500 mr-3"></i>
+                地域发展模式差异：石家庄与上海的企业生态对比
+            </h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-orange-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold text-orange-800 mb-4 flex items-center">
+                        <i class="fa-solid fa-city mr-2"></i>
+                        上海：服务业主导型经济
+                    </h3>
+                    <ul class="space-y-2 text-orange-700">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check mt-1 mr-2 text-orange-500"></i>
+                            第三产业占GDP比重达76.46%
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check mt-1 mr-2 text-orange-500"></i>
+                            聚焦集成电路、生物医药、人工智能三大先导产业
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check mt-1 mr-2 text-orange-500"></i>
+                            高端化、技术驱动型发展路径
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check mt-1 mr-2 text-orange-500"></i>
+                            人才集聚效应显著
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold text-blue-800 mb-4 flex items-center">
+                        <i class="fa-solid fa-industry mr-2"></i>
+                        石家庄：制造业基础
+                    </h3>
+                    <ul class="space-y-2 text-blue-700">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check mt-1 mr-2 text-blue-500"></i>
+                            传统制造业为主，新兴产业快速发展
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check mt-1 mr-2 text-blue-500"></i>
+                            生物医药、新一代电子信息、先进装备制造产业规模突破千亿
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check mt-1 mr-2 text-blue-500"></i>
+                            务实的发展策略，注重成本控制和市场开拓
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check mt-1 mr-2 text-blue-500"></i>
+                            面临人才流失挑战（本科以上人才净流出率达11%）
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 转型升级路径 -->
+        <div class="card mb-6 p-8">
+            <div class="absolute top-0 left-0 w-full h-full highlight-gradient-green"></div>
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+                <i class="fa-solid fa-rocket text-green-500 mr-3"></i>
+                转型升级路径：从传统到创新的跨越
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-green-50 p-6 rounded-lg">
+                    <h3 class="text-lg font-semibold text-green-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-cogs mr-2"></i>
+                        技术驱动型转型
+                    </h3>
+                    <p class="text-green-700 mb-2">代表企业：国惠环境</p>
+                    <p class="text-green-600 text-sm">通过持续技术创新，实现从单一设备制造到全产业链布局的跨越，推出"0元进场"创新商业模式。</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg">
+                    <h3 class="text-lg font-semibold text-blue-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-laptop-code mr-2"></i>
+                        数字化转型
+                    </h3>
+                    <p class="text-blue-700 mb-2">代表企业：中世建设咨询</p>
+                    <p class="text-blue-600 text-sm">自主研发63项软件著作权，应用大数据与人工智能，实现业务流程全面数字化和智能化升级。</p>
+                </div>
+                <div class="bg-red-50 p-6 rounded-lg">
+                    <h3 class="text-lg font-semibold text-red-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-link mr-2"></i>
+                        价值链延伸
+                    </h3>
+                    <p class="text-red-700 mb-2">代表企业：金盛达医疗</p>
+                    <p class="text-red-600 text-sm">从贸易代理向"代理+自研+生产+服务"全产业链转型，成功推出国内领先水平的监护设备。</p>
+                </div>
+                <div class="bg-purple-50 p-6 rounded-lg">
+                    <h3 class="text-lg font-semibold text-purple-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-lightbulb mr-2"></i>
+                        多元化发展
+                    </h3>
+                    <p class="text-purple-700 mb-2">代表企业：多康采暖</p>
+                    <p class="text-purple-600 text-sm">通过持续产品创新，形成40多个型号和系列的产品矩阵，实现市场精准细分和深度覆盖。</p>
+                </div>
+                <div class="bg-orange-50 p-6 rounded-lg">
+                    <h3 class="text-lg font-semibold text-orange-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-expand-arrows-alt mr-2"></i>
+                        区域扩张
+                    </h3>
+                    <p class="text-orange-700 mb-2">代表企业：中世建设工程</p>
+                    <p class="text-orange-600 text-sm">立足本地市场，通过资质建设和前瞻性战略布局（如设立雄安分公司）实现区域扩张。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 面临挑战与应对策略 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-6 mb-6">
+            <div class="card p-8">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-red"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-exclamation-triangle text-red-500 mr-3"></i>
+                    面临的挑战
+                </h2>
+                <div class="space-y-4">
+                    <div class="flex items-start">
+                        <div class="bg-red-100 p-2 rounded-full mr-3">
+                            <i class="fa-solid fa-smog text-red-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">环保压力与成本上升</h3>
+                            <p class="text-gray-600 text-sm">日益严格的环保要求和原材料成本上升带来的双重压力。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-red-100 p-2 rounded-full mr-3">
+                            <i class="fa-solid fa-brain text-red-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">创新能力不足</h3>
+                            <p class="text-gray-600 text-sm">研发投入不足，人才短缺，制约企业技术升级和产品创新。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-red-100 p-2 rounded-full mr-3">
+                            <i class="fa-solid fa-users text-red-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">市场竞争加剧</h3>
+                            <p class="text-gray-600 text-sm">同质化竞争严重，价格战导致利润下降，企业陷入恶性循环。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-red-100 p-2 rounded-full mr-3">
+                            <i class="fa-solid fa-database text-red-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">数字化转型压力</h3>
+                            <p class="text-gray-600 text-sm">技术门槛高，投资回报不确定，中小企业转型困难。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-red-100 p-2 rounded-full mr-3">
+                            <i class="fa-solid fa-coins text-red-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">融资难题</h3>
+                            <p class="text-gray-600 text-sm">融资渠道单一，银行贷款门槛高，资金需求与供给矛盾突出。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card p-8">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-green"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-lightbulb text-green-500 mr-3"></i>
+                    应对策略与发展建议
+                </h2>
+                <div class="space-y-4">
+                    <div class="flex items-start">
+                        <div class="bg-green-100 p-2 rounded-full mr-3">
+                            <i class="fa-solid fa-bullseye text-green-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">聚焦核心业务，打造差异化优势</h3>
+                            <p class="text-gray-600 text-sm">避免盲目多元化，专注细分市场，通过技术创新和服务优化建立竞争壁垒。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-green-100 p-2 rounded-full mr-3">
+                            <i class="fa-solid fa-flask text-green-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">加强技术创新，提升核心竞争力</h3>
+                            <p class="text-gray-600 text-sm">加大研发投入，建立创新体系，注重知识产权保护，构建技术护城河。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-green-100 p-2 rounded-full mr-3">
+                            <i class="fa-solid fa-laptop text-green-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">推进数字化转型，提升运营效率</h3>
+                            <p class="text-gray-600 text-sm">制定切实可行的数字化战略，引入新技术新系统，提升效率和服务质量。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-green-100 p-2 rounded-full mr-3">
+                            <i class="fa-solid fa-user-graduate text-green-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">优化人才结构，增强创新活力</h3>
+                            <p class="text-gray-600 text-sm">建立完善的人才培养和引进机制，通过股权激励等方式吸引和留住优秀人才。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-green-100 p-2 rounded-full mr-3">
+                            <i class="fa-solid fa-handshake text-green-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">创新商业模式，拓展发展空间</h3>
+                            <p class="text-gray-600 text-sm">探索新的商业模式，如"0元进场"模式，实现企业与客户的双赢。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 结语 -->
+        <div class="card p-8">
+            <div class="absolute top-0 left-0 w-full h-full highlight-gradient-blue"></div>
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+                <i class="fa-solid fa-flag-checkered text-blue-500 mr-3"></i>
+                结语：发展趋势与战略建议
+            </h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-700 mb-4">行业发展趋势展望</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-fire text-orange-500 mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-gray-800">采暖设备行业清洁化转型</h4>
+                                <p class="text-gray-600 text-sm">向清洁能源设备转型，加快技术创新和产品升级。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-leaf text-green-500 mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-gray-800">环保科技产业化加速</h4>
+                                <p class="text-gray-600 text-sm">固废处理、污水处理等领域技术领先企业将占据更大市场份额。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-calculator text-purple-500 mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-gray-800">工程咨询数字化升级</h4>
+                                <p class="text-gray-600 text-sm">智能化、自动化服务模式将逐步取代传统人工服务。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-heart-pulse text-red-500 mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-gray-800">医疗器械国产化进程</h4>
+                                <p class="text-gray-600 text-sm">高端医疗设备领域具有自主知识产权的企业将获得更大发展空间。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-700 mb-4">区域发展政策建议</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-handshake text-blue-500 mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-gray-800">加强区域协同，实现优势互补</h4>
+                                <p class="text-gray-600 text-sm">建立常态化企业交流机制，促进技术、人才、资本等要素自由流动。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-building text-indigo-500 mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-gray-800">优化营商环境，降低企业成本</h4>
+                                <p class="text-gray-600 text-sm">简化审批流程，出台更多税收、社保、融资等优惠政策。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-lightbulb text-yellow-500 mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-gray-800">加大创新支持，提升区域竞争力</h4>
+                                <p class="text-gray-600 text-sm">设立区域创新基金，加强创新平台建设，提供技术研发、成果转化服务。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-user-friends text-pink-500 mt-1 mr-3"></i>
+                            <div>
+                                <h4 class="font-medium text-gray-800">完善人才政策，吸引高端人才</h4>
+                                <p class="text-gray-600 text-sm">通过住房补贴、子女教育等措施，吸引高端人才，缓解人才流失问题。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 bg-blue-50 p-6 rounded-lg">
+                <p class="text-gray-700 text-center italic">
+                    "通过对六家企业的深入研究，我们看到了不同地域、不同行业企业的发展特征和转型路径。这些企业的成功经验和面临的挑战，为其他中小企业的发展提供了宝贵的借鉴。在新的发展阶段，企业需要顺应时代潮流，坚持创新驱动，加强协同合作，才能在激烈的市场竞争中立于不败之地。"
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    // 中世建设咨询行业排名变化图表
+    const rankCtx = document.getElementById('rankChart').getContext('2d');
+    const rankChart = new Chart(rankCtx, {
+        type: 'line',
+        data: {
+            labels: ['2006', '2007', '2009', '2011', '2014'],
+            datasets: [{
+                label: '全国排名',
+                data: [99, 27, 13, 11, 11],
+                backgroundColor: 'rgba(139, 92, 246, 0.2)',
+                borderColor: 'rgba(139, 92, 246, 1)',
+                borderWidth: 3,
+                pointBackgroundColor: 'rgba(139, 92, 246, 1)',
+                pointRadius: 5,
+                tension: 0.3,
+                fill: true
+            }]
+        },
+        options: {
+            maintainAspectRatio: false,
+            responsive: true,
+            plugins: {
+                legend: {
+                    display: false
+                },
+                tooltip: {
+                    backgroundColor: '#fff',
+                    titleColor: '#333',
+                    bodyColor: '#666',
+                    borderColor: '#ddd',
+                    borderWidth: 1,
+                    padding: 10,
+                    callbacks: {
+                        label: function(context) {
+                            return `全国排名: ${context.parsed.y}位`;
+                        }
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    reverse: true,
+                    beginAtZero: true,
+                    max: 100,
+                    ticks: {
+                        stepSize: 20,
+                        callback: function(value) {
+                            return value + '位';
+                        }
+                    },
+                    grid: {
+                        color: 'rgba(0, 0, 0, 0.05)'
+                    }
+                },
+                x: {
+                    grid: {
+                        display: false
+                    }
+                }
+            }
+        }
+    });
+</script>
+</html>
